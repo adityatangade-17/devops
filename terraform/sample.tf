@@ -20,7 +20,7 @@ resource "aws_instance" "myec2-2" {
 }
 data "aws_ami" "myami" {
   most_recent = true
-  owners      = ["self"] 
+  owners      = ["self"]
   filter {
     name   = "name"
     values = ["spiderman-*"]
