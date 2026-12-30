@@ -1,0 +1,9 @@
+-name: Sample Playbook
+hosts: all
+  tasks:
+    - name: Print a message
+      debug:
+        msg: "Hello, Ansible!"
+      - name: print_animal_name
+        debug:
+          msg: "tiger" 
