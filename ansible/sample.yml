@@ -4,9 +4,9 @@
   vars:
     animal: "elephant"
 
-    var_files:
+  var_files:
       - var.txt
-  prompt:
+  var_prompt:
     - name: Enter your value
       prompt: "enter your animal name"
       
