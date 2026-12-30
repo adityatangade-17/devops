@@ -3,6 +3,8 @@
   hosts: all
   vars:
     animal: "elephant"
+    var_files:
+      - var.txt
   tasks:
     - name: Print a message
       debug:
