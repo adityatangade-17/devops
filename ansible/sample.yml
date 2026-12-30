@@ -1,6 +1,8 @@
 
 - name: Sample Playbook
   hosts: all
+  vars:
+    animal: "elephant"
   tasks:
     - name: Print a message
       debug:
@@ -8,5 +10,8 @@
 
     - name: print_animal_name
       debug:
-        msg: "tiger"
+        msg: "{{ animal }}"
+    - name: print_animal_name
+      debug:
+        msg: "{{ animal }}"
 
