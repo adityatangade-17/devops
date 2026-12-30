@@ -14,4 +14,5 @@
     - name: print_animal_name
       debug:
         msg: "{{ animal }}"
-
+      vars:
+        animal: "tiger"
