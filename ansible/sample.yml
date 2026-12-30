@@ -2,7 +2,7 @@
 - name: Sample Playbook
   hosts: all
   vars:
-    animal: "elephant"
+#    animal: "elephant"
     var_files:
       - var.txt
   tasks:
