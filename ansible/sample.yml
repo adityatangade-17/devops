@@ -1,15 +1,16 @@
-
+---
 - name: Sample Playbook
   hosts: all
   vars:
     animal: "elephant"
 
-  var_files:
-      - var.txt
-  var_prompt:
-    - name: Enter your value
+  vars_files:
+    - var.txt
+
+  vars_prompt:
+    - name: animal
       prompt: "enter your animal name"
-      
+
   tasks:
     - name: Print a message
       debug:
@@ -18,7 +19,8 @@
     - name: print_animal_name
       debug:
         msg: "{{ animal }}"
-    - name: print_animal_name
+
+    - name: print_animal_name_local
       debug:
         msg: "{{ animal }}"
       vars:
