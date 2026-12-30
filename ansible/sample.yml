@@ -3,7 +3,8 @@
   hosts: all
   vars:
     animal: "elephant"
-  var_files:
+
+    var_files:
       - var.txt
   prompt:
     - name: Enter your value
