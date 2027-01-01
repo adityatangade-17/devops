@@ -1,26 +1,28 @@
 - name: install multiple packages
   hosts: all
   tasks:
-  - name: print multiple data
-    debug:
-      msg: "Installing package: {{item}}"
+    - name: print multiple data
+      debug:
+        msg: "Installing package: {{ item }}"
       loop:
         - hello
         - who
         - are
         - you
-  - name: install multiple packages
-    package:
-      name: "{{ item }}"
-      state: present
+
+    - name: install multiple packages
+      package:
+        name: "{{ item }}"
+        state: present
       loop:
-          - apache2
-          - wget
-          - vim
-          - curl
-  - name: execute multiple commands
-    shell: 
-      cmd : "{{ item }}"
+        - apache2
+        - wget
+        - vim
+        - curl
+
+    - name: execute multiple commands
+      shell:
+        cmd: "{{ item }}"
       loop:
         - pwd
         - cat
