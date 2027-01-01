@@ -6,10 +6,14 @@
       yum:
         name: httpd
         state: present
-        when: ansible_os_family == "RedHat"
-    -   name: install apache2
-        apt:
+      when: ansible_os_family == "RedHat"
+    -  name: install apache2
+       apt:
         name: apache2
         state: present
-        when: ansible_os_family == "Debian"
-   
+       when: ansible_os_family == "Debian"
+    - name: install git
+      apt:
+        name: git
+        state: present
+      when: ansible_os_family == "Debian"
