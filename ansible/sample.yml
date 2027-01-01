@@ -26,9 +26,9 @@
       vars:
         animal: "tiger"
 
-  -  name: register value of cmd
-      shell: "hostname"
-      register: data
+    -  name: register value of cmd
+       shell: "hostname"
+       register: data
 
     - name: print registered data
       debug:
