@@ -32,4 +32,4 @@
 
     - name: print registered data
       debug:
-        msg: "{{ data }}"
+        msg: "{{ data.stdout }}"
