@@ -1,5 +1,6 @@
 - name: install multiple packages
   hosts: all
+  become: true
   tasks:
     - name: print multiple data
       debug:
