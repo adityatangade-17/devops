@@ -11,17 +11,16 @@
         - you
   - name: install multiple packages
     package:
-      name: {{item}}
-        
-        state: present
-        loop:
+      name: "{{ item }}"
+      state: present
+      loop:
           - apache2
           - wget
           - vim
           - curl
   - name: execute multiple commands
     shell: 
-      cmd : {{ item }}
+      cmd : "{{ item }}"
       loop:
         - pwd
         - cat
