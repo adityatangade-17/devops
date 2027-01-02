@@ -1,0 +1,6 @@
+- name: caling weserver role
+  hosts: all
+  become: yes
+  roles:
+    - role: webserver
+       
