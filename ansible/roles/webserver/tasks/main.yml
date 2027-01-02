@@ -1,31 +1,33 @@
 #SPDX-License-Identifier: MIT-0
 ---
 # tasks file for webserver
- - name: print multiple data
-      debug:
-        msg: "Installing package: {{ item }}"
-      loop:
-        - hello
-        - who
-        - are
-        - you
- -  name: install pakage
-    package:
-      name: "{{ pkg}}"
-      state: present
-    when: ansible_os_family == "Debian"
- -  name: copy webpage to apache2
-    copy:
+- name: print multiple data
+  debug:
+    msg: "Installing package: {{ item }}"
+  loop:
+    - hello
+    - who
+    - are
+    - you
+
+- name: install package
+  package:
+    name: "{{ pkg }}"
+    state: present
+  when: ansible_os_family == "Debian"
+
+- name: copy webpage to apache2
+  copy:
     src: index.html
     dest: /var/www/html/index.html
-    tags:
+  tags:
     - copytask
-    notify: start service
+  notify: start service
 
- -   name: copy sample.txt file
-     copy:
-     src: sample.txt
-     dest: /opt/sample.txt
-     tags:
+- name: copy sample.txt file
+  copy:
+    src: sample.txt
+    dest: /opt/sample.txt
+  tags:
     - copytask
-     notify: start service
+  notify: start service
